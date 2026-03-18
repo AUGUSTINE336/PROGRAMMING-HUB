@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<title>ALGARITHIM</title>
+<style>
+
+body{
+	background:aqua;
+	font-family:Arial, Helvetica, sans-serif;
+	text-align:center;
+	margin:0;
+}
+
+button{
+	background:lime;
+	padding:10px 20px;
+	font-family:Arial, Helvetica, sans-serif;
+}
+
+marquee{
+	background:fuchsia;
+	font-family:Arial, Helvetica, sans-serif;
+	position:relative;
+}
+nav{
+	background:lime;
+}
+p{
+	font-size:small;
+}
+nav a{
+	font-family:Arial, Helvetica, sans-serif;
+	padding:10px 20px;
+}
+nav a.hover{
+	padding:5px 10px;
+	background-color:gray;
+}
+.image-box{
+	width:200px;
+	height:150px;
+	background-position:center;
+}
+
+button{
+	background-color:gray;
+	position:relative;
+}
+.auto-style1 {
+	margin-left: 0px;
+}
+iframe{
+	border:thick;
+	position:relative;
+}
+</style>
+<body>
+<h1>PROGRAMMING HUB</h1>
+
+<nav>
+	<a href="ggggs/html_tutorial.pdf">HTML</a>&nbsp;
+	<a href="ggggs/A_Practical_Introduction_to_Python_Programming_Heinold%20-%20Copy%20(1).pdf">PYTHON</a>
+	<a href="javascript_tutorial.pdf">JAVASCRIPT</a> <a href="css_tutorial.pdf">
+	css</a> <a href="SQL-Manual.pdf">SQL</a> <a href="csharp_tutorial.pdf">C#</a>
+</nav>
+
+<p>
+Newcastle University e-prints
+Date deposited: 11th February 2011
+Version of file: Author final
+Peer Review Status: Peer reviewed
+Citation for item:
+Randell B. The Origins of Computer Programming. IEEE Annals of the History of Computing 1994,
+16(4), 6-14.
+Further information on publisher website:
+http://www.ieee.org/index.html
+Publisher’s copyright statement:
+© 1994 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all
+other users, including reprinting/ republishing this material for advertising or promotional purposes,
+creating new collective works for resale or redistribution to servers or lists, or reuse of any copyrighted
+components of this work in other works.
+The definitive version of this article is available at:
+http://dx.doi.org/10.1109/85.329752
+Always use the definitive version when citing.
+Use Policy:
+The full-text may be used and/or reproduced and given to third parties in any format or medium,
+without prior permission or charge, for personal research or study, educational, or not for profit
+purposes provided that:
+• A full bibliographic reference is made to the original source
+• A link is made to the metadata record in Newcastle E-prints
+• The full text is not changed in any way.
+The full-text must not be sold in any format or medium without the formal permission of the
+copyright holders.
+Robinson Library, University of Newcastle upon Tyne, Newcastle upon Tyne.
+NE1 7RU. Tel. 0191 222 6000
+1
+<hr />
+<u>THE ORIGINS OF COMPUTER PROGRAMMING</U>
+Brian Randell
+Abstract
+This paper describes some of the early developments which can now be
+viewed as constituting steps towards the development of program control,
+and of the modern concept of a stored program. In particular, it discusses
+early automatic devices, Babbage's contributions set against a
+background of the technology of his day, the contributions of some of
+his direct successors, and the genesis of the stored-program idea.
+Keywords
+Automata, Charles Babbage, History of Programming, Sequence Control,
+Stored Program Concept.
+INTRODUCTION
+This paper concerns the pre-history of programming, and some of the major
+developments that occurred en route to the development of the stored-program concept,
+but does not attempt to provide a complete history of the subject. Indeed, given the
+difficulty of assessing the ways and extent to which any given achievement affected later
+developments, this account will be more in the nature of a partial chronology than a
+history. However, I have tried to avoid the standard pitfall of a chronology – that of
+becoming mainly a catalogue of claimed “firsts”. Such identifications are often
+misleading and controversial; in any case, with enough qualifications, almost anything
+can be so categorized.
+Another pitfall I have attempted to avoid is that of giving just a “Whig
+interpretation” of history. Quoting [11]: “Whig historians produced chronicles of the
+heroes of the past, whose achievements were celebrated because they did well on a scale
+of values determined by the degree of accord with a present state of scientific knowledge
+and belief. . . . Historians of science since the 1950s have generally abandoned [this
+approach to history because] they have come to see the advantages of studying the
+scientific thought of the past in the direct terms of the problems and intellectual currents
+of the time under which any work was done, rather than merely ʻgradingʼ it in a
+schoolmasterish way in terms of its degree of accord with the present.”
+Thus, though this brief account has no pretensions to advancing the state of
+historical investigations into the origins of programming, it does aim to provide at least
+some brief explanations of the nature and extent of the intellectual and technical
+2
+achievements that were involved in a few selected developments. However, it is important
+to realize that many of these particular developments have been selected more because I
+personally find them interesting from our current perspective than because of any
+contemporary importance or subsequent influence that I might believe or hope they have
+had.
+
+<hr />
+<u>EARLY AUTOMATA</u>
+One of the difficulties of discussing the historical origins of a subject is to
+decide where to begin. Charles Babbage's ideas relating to what we now know as
+programming significantly surpassed what had gone before, and like virtually all of his
+work on computing were hardly to be matched, leave alone surpassed, for a century
+afterwards. Thus, regardless of whether or not they significantly influenced the modern
+development of the subject, they could make a very appropriate starting point for this
+account. However, this paper takes a much earlier era as its starting point, since the great
+degree of innovativeness Babbage demonstrated cannot be adequately appreciated
+without some knowledge of the state of the “relevant arts” when he started his work,
+especially from an era in which computers have become so ubiquitous.
+A most important art in this regard was that of means for specifying a sequence
+of choices amongst a set of possible machine actions in such a way that the machine can
+carry out the sequence completely automatically. There were of course other specialized
+arts that Babbage needed for his Analytical Engine (quite apart from such general
+facilities as tools for the accurate machining of mechanical components). These included
+means of storing large quantities of retrievable and changeable numerical and logical
+data, and of means for performing arithmetic operations mechanically. And in fact
+technologies for these latter arts were nothing like as well established by the 1830s, as
+were pegged cylinders and Jacquard cards, the two technologies that Babbage planned to
+use as means for automatic sequence control for his Analytical Engine. But it is just
+these two technologies that will be taken as the initial point of departure, for an account
+which deliberately confines itself closely just to programming-related issues.
+The pegged cylinder, still used in music boxes on sale today, though probably
+not for much longer, can (at least with hindsight), be traced back to the time of Heron of
+ria [4; Alexand31]. In about 100 AD he described mechanisms involving the winding of
+a rope to and fro over the surface of a cylinder, from peg to peg, in such a way that when
+the cylinder was turned the rope wound and unwound irregularly, causing various other
+devices to perform a small sequence of actions. By this means several apparently
+miraculous effects were achieved, such as temple doors that apparently opened
+themselves and religious effigies that moved uncannily.
+3
+FIGURE 1
+Figure 1: The Moving Temple of Bacchus, by Heron of Alexandria, showing a
+weight resting on a layer of millet or mustard seed. This weight descended
+slowly as the seed escaped from the upper compartment, and caused the rope to
+be unwound from the cylinder.
+FIGURE 2
+Figure 2: The forerunner of the pegged cylinder used by Heron of Alexandria.
+The rope contained eyelets which fitted over pegs protruding from the cylinder,
+and was fixed to the cylinder with wax. Thus as it was slowly pulled off the
+cylinder, the cylinder rotated first one way, then another, at various speeds.
+The technique of using the pegs themselves directly, rather than such a rope, as
+the means of causing other mechanisms to go through complicated series of repetitive
+motions can be traced back as far as the thirteenth century, if not beyond. For example,
+Arabic drawings [16]. dating from this era show mechanisms such as one used in a
+model boat, powered by water pressure from a tank above the deck, which turned an axle
+which functioned as a pegged cylinder. The pegs on this cylinder caused little model
+human figures to move, for example, some so as to row the boat around a pond, and
+others to bang drums and cymbals - the boat being intended for entertainment purposes
+at royal drinking parties!
+The written descriptions accompanying the drawings are so precise and detailed
+that there can be little doubt that the device was actually built and used. The flavour of
+these descriptions can be obtained from the following quotation:
+“The figure of a slave-girl flautist is made from jointed copper. She
+holds a flute with its end in her mouth. Next to her is a tambourine
+player, then a harpist, then another tambourine player. ... To the axle [i.e.
+4
+cylinder] a short peg is fitted, the end of which, when the [water-driven]
+wheel rotates, comes down on to the bent-up rod for the [tambourine-
+playerʼs] hand, and presses it down. So the hand moves up and down. A
+single peg on the axle is not sufficient, and so two pegs are fitted close to
+each other opposite this peg, so that the movement of the hand gives two
+beats and one [beat].”
+FIGURE 3
+Figure 3: The 13th century model boat of Ibn al-Razzaz al-Jazzari. The pegged
+cylinder which controlled the actions of the various figures is seen underneath
+the main water tank, and to the left of the water wheel.
+It is also known that similar pegged cylinder mechanisms were in use in Europe
+a century or so later to control the movements of model figures decorating large church
+clocks, and the playing of their bells. In most cases each set of pegs around a given
+circumference of the cylinder simply controlled the occurrences of a given action, such
+as a particular movement of a marionette, or the sounding of a particular musical note –
+thus we can view each potential peg position as storing a binary digit. (In some other,
+later, devices the actual shape or length of the peg was significant, so more information
+was provided by each peg.) In almost all cases, however, until quite late on, it would
+seem that such pegged cylinders were regarded as an integral part of the machine they
+were controlling. The insertion and removal of individual pegs was sometimes facilitated,
+but the cylinder itself could not usually be readily replaced by another one in order to
+cause, say, a different tune to be played.
+FIGURE 4
+Figure 4: Part of the mechanism of the large “Hydraulic Organ” of Salomon de
+Caus (1576-1626), showing the pegged cylinder which was used to control the
+operation of the keys of a flute.
+5
+<hr />
+<u>VAUCANSON AND JACQUARD</u>
+The idea, or certainly the regular practice, of controlling a machine by
+sequencing information held on some clearly separate medium, so that a large variety of
+different sequences would typically be prepared away from the machine, over its lifetime,
+seems to have arisen first in the weaving industry, in fact in the early eighteenth century.
+In contrast, interchangeable pegged cylinders, and for that matter other interchangeable
+media such as punched tapes and disks, were not commonly used in automatic musical
+instruments and other automata until over a century later, though then they became
+extremely popular – for an account of the subsequent development of musical automata
+see, for example, [7].
+Through the efforts starting in the early 1700s of a small series of French
+inventors, namely Bouchon, Falcon and Vaucanson, automatic sequencing was applied
+to silk-weaving so as to produce figured silken cloth [22; 29]. Such sequencing devices
+finally became commercially successful in the first decade of the nineteenth century,
+when Jacquard devised a fully automatic draw-loom which used strung-together
+punched cards (acting essentially as a wide punched paper tape). Each card controlled
+the selection of warp threads that were to be raised ready for a single passage across the
+loom of the shuttle carrying the weft thread. The result was to cause a complex pattern to
+be woven into the cloth. Earlier devices by Bouchon and Falcon also used tape or
+strung-together cards but were only semi-automated; Vaucansonʼs fully-automatic
+drawloom used a perforated cylinder, and hence was suitable only for comparatively
+simple repetitive patterns. The Jacquard technology spread rapidly – so rapidly in fact as
+to cause considerable industrial unrest – and thousands of examples of the Jacquard
+loom, as it came to be known, were in operation by the 1830s, including many in Britain.
+Viewed from a current perspective, Jacquard looms are also of interest as
+marking the first time that automatic sequence control was used for serious commercial
+purposes, as opposed to being used for “merely” impressing or entertaining, or even
+frightening, people. However this view of their relative importance, and hence implication
+concerning how they were appreciated at the time, owes overmuch to hindsight and
+twentieth century values. Indeed, it seems clear that for centuries what many people, even
+serious philosophers, found most fascinating was the idea that human-like mechanical
+figures could be made to perform intricate life-like movements completely automatically
+[10].
+For example, in the mid-18th century Vaucanson seems to have been much more
+famous for constructing and exhibiting such mechanical automata, which included a life-
+like human figure that played a real flute, and a very realistic duck, than for the very
+significant contributions he made to what later became known as the Jacquard
+technology [12]. He incidentally provides the first known link between the topics of
+automatic weaving and of mechanical automata. And Babbage himself gives the
+impression that visitors to his famous soirées tended to be more interested in the
+mechanical automaton that he had acquired, which he called his “silver lady”, than in
+6
+his work on machines which were intended to be used for automating the production
+and printing various practically-useful mathematical tables.
+FIGURE 5
+Figure 5: The famous mechanical automata constructed and exhibited by
+Jacques Vaucanson in the mid-18th century - the very lifelike Flute Player, Duck
+and Drummer
+Jacquard technology enabled much longer action sequences to be specified than
+did pegged cylinders, and hence could be used to control the weaving of extremely
+complex patterns – one famous early example being a woven silk portrait of Jacquard,
+fine enough to be taken for a print made from a steel engraving, whose weaving involved
+no less than 20,000 cards. (Babbage is known to have been the proud possessor of one
+of these portraits, and to have presented another to the Grand Duke of Tuscany [3].)
+Moreover the sets of cards were manifestly physically separate from the machine they
+controlled, and the need for their production, on a grand scale, gave rise to a whole range
+of skills and tools.
+Designs were normally drawn out on squared paper, from the successive lines of
+which the holes to be punched in a series of cards could be determined directly.
+Machines were soon introduced to aid the correct punching of cards from such designs,
+and also the making of multiple copies of a given card, and of a duplicate of a card
+sequence [22]. Incidentally, a splendid set of such machines is to be found, along with
+historic looms by Vaucanson, Jacquard and others, in the Musée des Techniques of the
+Conservatoire des Arts et Métiers, in Paris.
+FIGURE 6
+Figure 6: Devices used in early Jacquard-card making
+7
+However, so direct was the step of transcribing a drawing in order to produce a
+card sequence that it would be misleading to regard Jacquard cards and their preparation
+as involving any real form of programming. Card strings could be tied into a simple
+single loop, so as to control the weaving of a repeated pattern. But each of the set of
+possible actions that could be requested always had exactly the same effect, and thus
+each card caused the machine to do exactly the same thing each time it was read; and the
+sequence of such actions was totally immutable.
+It was in fact to be Babbage who, in connection with his plans for using both
+punched cards and pegged cylinders, was for the first time to get past, indeed far past,
+these restrictions. As a result he got very near, if not quite, to the ideas of (machine-level)
+programming and of microprogramming as they are now understood.<a href="https://www.classcentral.com/course/freecodecamp-html-and-css-tutorials-56992?utm_source=chatgpt.com">COURSE VIDEOS</a>
+<hr />
+<u>CHARLES BABBAGE</u>
+Charles Babbage first became interested in automatic calculation in 1821, when
+he started his work on difference engines [15; 32]. However his ideas soon progressed
+far beyond that of a special-purpose calculating machine – indeed almost as soon as he
+started work on his first full size Difference Engine he became dissatisfied with its
+limitations. In particular, he wished to avoid the need to have the highest order of
+difference constant, in order to be able to use the machine directly for transcendental as
+well as algebraic functions.
+In 1834 Babbage started active work on these matters, and on problems such as
+division and the need to speed up the part of the addition mechanism which dealt with
+the assimilation of carry digits. He developed several very ingenious methods of carry
+assimilation, but the time savings so obtained would have been at the cost of a
+considerable amount of complex machinery. This led Babbage to realize the advantages
+of having a single centralized arithmetic mechanism, the “mill”, separate from the
+“figure axes”, i.e. columns of geared wheels which acted merely as storage locations
+rather than as accumulators, each with their own adding mechanisms, as in his difference
+engines.
+The complexity of his new “Analytical Engine” and in particular its mill, was
+such that Babbage sought a method of simplifying and making explicit the required
+sequencing of the activities of the various component mechanisms, for example in
+carrying out each individual addition, multiplication, etc. He made what was perhaps at
+the time a fairly natural choice, namely a pegged cylinder, for this sequencing
+requirement.
+
+
+<hr />
+
+<a href="https://www.youtube.com/watch?V=G3e-cpLofc">ONLINE VIDEOS</a>
+
+
+<a href="https://www.codeacademy.com">CLICK FOR MORE</a>
+
+
+<a href="https://www.freecodecamp.org">CODE CAMP</a>
+<hr />
+
+<iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/rfscVS0vtbw" 
+        title="Python Tutorial" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+</iframe>
+</body>
+</head>
+</html>
